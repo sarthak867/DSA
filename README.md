@@ -165,6 +165,7 @@ DSA practice
 | [0030-substring-with-concatenation-of-all-words](https://github.com/sarthak867/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/sarthak867/DSA/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/sarthak867/DSA/tree/master/0041-first-missing-positive) |
+| [0242-valid-anagram](https://github.com/sarthak867/DSA/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/sarthak867/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0767-reorganize-string](https://github.com/sarthak867/DSA/tree/master/0767-reorganize-string) |
 | [0874-walking-robot-simulation](https://github.com/sarthak867/DSA/tree/master/0874-walking-robot-simulation) |
@@ -448,6 +449,7 @@ DSA practice
 | [0016-3sum-closest](https://github.com/sarthak867/DSA/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/sarthak867/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/sarthak867/DSA/tree/master/0075-sort-colors) |
+| [0242-valid-anagram](https://github.com/sarthak867/DSA/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/sarthak867/DSA/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/sarthak867/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0761-special-binary-string](https://github.com/sarthak867/DSA/tree/master/0761-special-binary-string) |
@@ -578,6 +580,7 @@ DSA practice
 | [0058-length-of-last-word](https://github.com/sarthak867/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sarthak867/DSA/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/sarthak867/DSA/tree/master/0224-basic-calculator) |
+| [0242-valid-anagram](https://github.com/sarthak867/DSA/tree/master/0242-valid-anagram) |
 | [0273-integer-to-english-words](https://github.com/sarthak867/DSA/tree/master/0273-integer-to-english-words) |
 | [0394-decode-string](https://github.com/sarthak867/DSA/tree/master/0394-decode-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sarthak867/DSA/tree/master/0451-sort-characters-by-frequency) |
